@@ -277,3 +277,7 @@ Some files have no `main()`. They are answers for sites such as LeetCode, which 
 - [CESBuilding Roads](Practice%20Problem/%5BCES%5DBuildingRoads.cpp)
 - [CESCounting Rooms](Practice%20Problem/%5BCES%5DCounting_Rooms.cpp)
 - [Student with highest mark](Practice%20Problem/student_with_highest_mark.cpp)
+
+## Licence
+
+[MIT](LICENSE). The PDF is not covered.
