@@ -11,6 +11,20 @@ bash check.sh      # checks that every program compiles
 
 Some files have no `main()`. They are answers for sites such as LeetCode, which add it themselves.
 
+## How it fits together
+
+```mermaid
+flowchart TD
+    A[First programs] --> B[Complexity and vectors]
+    B --> C[Linked lists]
+    C --> D[Stack and queue]
+    D --> E[Binary trees and search trees]
+    E --> F[Heap, map and set]
+    F --> G[Graphs: BFS and DFS]
+    G --> H[Cycles and shortest paths]
+    H --> I[Dynamic programming]
+```
+
 ## Contents
 
 ### Complexity
