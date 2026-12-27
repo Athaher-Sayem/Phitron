@@ -1,0 +1,8 @@
+*.exe
+*.out
+*.o
+*.class
+output.txt
+.vscode/
+.cph/
+tempCodeRunnerFile.*
